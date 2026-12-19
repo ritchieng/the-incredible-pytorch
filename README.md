@@ -242,6 +242,7 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
 - [Tab Transformer](https://github.com/lucidrains/tab-transformer-pytorch)
 - [PyTorch-TabNet: Attentive Interpretable Tabular Learning](https://github.com/dreamquark-ai/tabnet)
 - [carefree-learn: A minimal Automatic Machine Learning (AutoML) solution for tabular datasets based on PyTorch](https://github.com/carefree0910/carefree-learn)
+- [ezragodev/modevc-radar-mcp](https://github.com/ezragodev/modevc-radar-mcp) - MIT-licensed MCP server providing structured VC directory lookups, SEC Form D/ADV queries, and LLM token cost calculators (`https://modevc.com/api/mcp`).
 
 ## <a name='Visualization'></a>Visualization
 - [Loss Visualization](https://github.com/tomgoldstein/loss-landscape)
