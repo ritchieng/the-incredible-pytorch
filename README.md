@@ -141,7 +141,6 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
   - [OpenLLaMA, permissively licensed open source reproduction of Meta AI's LLaMA](https://github.com/openlm-research/open_llama)
   - [RedPajama, leading open-source models with package to reproduce LLaMA training dataset](https://github.com/togethercomputer/RedPajama-Data)
   - [MosaicML LLM Foundry, codebase for training, finetuning, and deploying LLMs](https://github.com/mosaicml/llm-foundry)
-  - [TECS-L (Golden MoE), dense-to-MoE conversion framework with optimal inhibition ratio I≈1/e for PyTorch LLMs](https://github.com/need-singularity/TECS-L)
   - [OpenLanguageModel (OLM), PyTorch-native library for building and training transformer language models out of readable nn.Modules, with architecture presets from GPT-2 to Llama 3, Qwen 3 and DeepSeek-V3](https://github.com/openlanguagemodel/openlanguagemodel)
 - Japanese
   - [Japanese Llama](https://github.com/masa3141/japanese-alpaca-lora)
@@ -190,7 +189,7 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
   - [AutoGPT, autonomous GPT-4 experiment to make GPT-4 fully autonomous](https://github.com/Significant-Gravitas/AutoGPT)
   - [BabyAGI, example of an AI-powered task management system](https://github.com/yoheinakajima/babyagi)
   - [LangChain Agents, building agents with LangChain](https://github.com/langchain-ai/langchain/tree/master/libs/langchain/langchain/agents)
-  - [ReAct: Reasoning and Acting with Language Models](https://github.com/princeton-nlp/react)
+  - [ReAct: Reasoning and Acting with Language Models](https://github.com/ysymyth/ReAct)
   - [Voyager, open-ended embodied agent with large language models](https://github.com/MineDojo/Voyager)
 - Agent Orchestration and Frameworks  
   - [Semantic Kernel, lightweight SDK for integrating AI services](https://github.com/microsoft/semantic-kernel)
@@ -233,7 +232,6 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
   - [Alibi, algorithms for explaining machine learning models](https://github.com/SeldonIO/alibi)
 - Safety Evaluation and Testing
   - [AI Safety Gym, environments and tools for AI safety research](https://github.com/openai/safety-gym)
-  - [Anthropic's Constitutional AI implementations](https://github.com/anthropics/constitutional-ai)
   - [HarmBench, standardized evaluation framework for automated red teaming](https://github.com/centerforaisafety/HarmBench)
 
 ## <a name='TabularData'></a>Tabular Data
@@ -333,7 +331,6 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
 - [Learning to learn by gradient descent by gradient descent](https://github.com/ikostrikov/pytorch-meta-optimizer)
 - [Surrogate Gradient Learning in Spiking Neural Networks](https://github.com/fzenke/spytorch)
 - [TorchOpt: An Efficient Library for Differentiable Optimization](https://github.com/metaopt/torchopt)
-- [ph-training: Automatic Training with Persistent Homology](https://github.com/need-singularity/ph-training) - Uses topological data analysis (H0 persistence) to predict difficulty, find optimal LR, and detect overfitting in real-time (r=0.998).
 - [zij](https://github.com/junaidaliop/zij) - A canon of deep learning optimization algorithms.
 ## <a name='Quantization'></a>Quantization
 - [Additive Power-of-Two Quantization: An Efficient Non-uniform Discretization For Neural Networks](https://github.com/yhhhli/APoT_Quantization)
@@ -346,7 +343,6 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
 
 ## <a name='NeuralNetworkCompression'></a>Neural Network Compression
 - [Bayesian Compression for Deep Learning](https://github.com/KarenUllrich/Tutorial_BayesianCompressionForDL)
-- [Neural Network Distiller by Intel AI Lab: a Python package for neural network compression research](https://github.com/NervanaSystems/distiller)
 - [Learning Sparse Neural Networks through L0 regularization](https://github.com/AMLab-Amsterdam/L0_regularization)
 - [Energy-constrained Compression for Deep Neural Networks via Weighted Sparse Projection and Layer Input Masking](https://github.com/hyang1990/model_based_energy_constrained_compression)
 - [EigenDamage: Structured Pruning in the Kronecker-Factored Eigenbasis](https://github.com/alecwangcq/EigenDamage-Pytorch)
@@ -401,7 +397,6 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
 ## <a name='VideoRecognition'></a>Video Recognition
 - [Dancing to Music](https://github.com/NVlabs/Dancing2Music)
 - [Devil Is in the Edges: Learning Semantic Boundaries from Noisy Annotations](https://github.com/nv-tlabs/STEAL)
-- [Deep Video Analytics](https://github.com/AKSHAYUBHAT/DeepVideoAnalytics)
 - [PredRNN: Recurrent Neural Networks for Predictive Learning using Spatiotemporal LSTMs](https://github.com/thuml/predrnn-pytorch)
 
 ## <a name='RecurrentNeuralNetworksRNNs'></a>Recurrent Neural Networks (RNNs)
@@ -519,7 +514,6 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
 - [GANDissect, PyTorch Tool for Visualizing Neurons in GANs](https://github.com/CSAILVision/gandissect)
 - [Learning deep representations by mutual information estimation and maximization](https://github.com/DuaneNielsen/DeepInfomaxPytorch)
 - [Variational Laplace Autoencoders](https://github.com/yookoon/VLAE)
-- [VeGANS, library for easily training GANs](https://github.com/unit8co/vegans)
 - [Progressive Growing of GANs for Improved Quality, Stability, and Variation](https://github.com/github-pengge/PyTorch-progressive_growing_of_gans)
 - [Conditional GAN](https://github.com/kmualim/CGAN-Pytorch/)
 - [Wasserstein GAN](https://github.com/martinarjovsky/WassersteinGAN)
@@ -659,7 +653,6 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
 - [Asynchronous Methods for Deep Reinforcement Learning](https://github.com/ikostrikov/pytorch-a3c)
 - [Continuous Deep Q-Learning with Model-based Acceleration](https://github.com/ikostrikov/pytorch-naf)
 - [Asynchronous Methods for Deep Reinforcement Learning for Atari 2600](https://github.com/dgriff777/rl_a3c_pytorch)
-- [Trust Region Policy Optimization](https://github.com/mjacar/pytorch-trpo)
 - [Neural Combinatorial Optimization with Reinforcement Learning](https://github.com/pemami4911/neural-combinatorial-rl-pytorch)
 - [Noisy Networks for Exploration](https://github.com/Kaixhin/NoisyNet-A3C)
 - [Distributed Proximal Policy Optimization](https://github.com/alexis-jacq/Pytorch-DPPO)
@@ -698,7 +691,6 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
 - [Meta-Sim: Learning to Generate Synthetic Datasets](https://github.com/nv-tlabs/meta-sim)
 
 ## <a name='NeuralNetworkGeneralImprovements'></a>Neural Network General Improvements
-- [PH Training, persistent homology-based training monitor that detects overfitting early using topological data analysis](https://github.com/need-singularity/ph-training)
 - [The Artificial Dendrite Network Library for PyTorch](https://github.com/PerforatedAI/PerforatedAI)
 - [In-Place Activated BatchNorm for Memory-Optimized Training of DNNs](https://github.com/mapillary/inplace_abn)
 - [Train longer, generalize better: closing the generalization gap in large batch training of neural networks](https://github.com/eladhoffer/bigBatch)
