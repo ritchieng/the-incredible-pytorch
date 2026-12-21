@@ -116,6 +116,7 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
 - [PyTorch Project Template](https://github.com/moemen95/PyTorch-Project-Template)
 - [Semantic Search with PyTorch](https://github.com/kuutsav/information-retrieval)
 - [TinyExp: Learn PyTorch with Short CPU Experiments and Controlled Comparisons](https://github.com/HKUST-SAIL/tinyexp)
+- [PyTorch Snippets: 100 Short, Self-Contained PyTorch Examples with Tests](https://github.com/Ralpberry-Labs/pytorch-snippets)
 
 ## <a name='LargeLanguageModels'></a>Large Language Models (LLMs)
 - LLM Tutorials
