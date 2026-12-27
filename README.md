@@ -767,6 +767,7 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
 - [torchcurves - differentiable parametric curve modules for PyTorch](https://github.com/alexshtf/torchcurves)
 - [HeyTensor - browser-based tensor shape calculator for 14 PyTorch layer types, with layer chaining and shape-error debugging](https://heytensor.com/)
 - [torchvulkan: a Vulkan backend for PyTorch, train and run models on AMD, Intel, NVIDIA, and Apple Silicon GPUs without CUDA or ROCm](https://github.com/zainsharief/torchvulkan)
+- [gpuemu: pytest plugin that fuzzes custom GPU kernels (Triton, raw CUDA, NumPy, with a PyTorch adapter) across seeded shapes against an fp64 reference, to catch silently wrong kernels that a one-shape allclose check passes](https://github.com/skelf-labs/gpuemu)
 
 
 ## <a name='PyTorchVideoTutorials'></a>PyTorch Video Tutorials
