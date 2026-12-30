@@ -687,6 +687,7 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
 - [Variational Recurrent Autoencoder for Timeseries Clustering](https://github.com/tejaslodaya/timeseries-clustering-vae)
 - [Spatio-Temporal Neural Networks for Space-Time Series Modeling and Relations Discovery](https://github.com/edouardelasalles/stnn)
 - [Flow Forecast: A deep learning for time series forecasting framework built in PyTorch](https://github.com/AIStream-Peelout/flow-forecast)
+- [ts-detection: Pretrained U-Net ensemble that finds anomalies, change points and the base type of a univariate time series](https://github.com/KereMath/ts-detection)
 
 ## <a name='FinancialMachineLearning'></a>Financial Machine Learning
 - [ml-quant-trading, PyTorch research stack for multi-factor trading with 213 factors, bias correction, portfolio optimization, and vectorized backtesting](https://github.com/initial-d/ml-quant-trading)
