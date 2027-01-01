@@ -208,6 +208,8 @@ This is a curated list of tutorials, projects, libraries, videos, papers, books 
 - Memory and Learning
   - [MemGPT, creating LLM agents with long-term memory](https://github.com/cpacker/MemGPT)
   - [Zep, fast, scalable building blocks for production LLM apps](https://github.com/getzep/zep)
+- Monitoring and Observability
+  - [LogBrew, application monitoring, error tracking, log management, distributed tracing, and OpenTelemetry with Python SDKs for LangChain, LlamaIndex, and OpenAI Agents plus a hosted MCP server and a generous free tier](https://logbrew.co)
 
 ## <a name='GuardrailsandAISafety'></a>Guardrails and AI Safety
 - Content Filtering and Moderation
